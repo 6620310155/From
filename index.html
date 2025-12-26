@@ -1,0 +1,138 @@
+
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radio Buttons Example</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+    </style>
+
+</head>
+
+<body>
+    <div class="container">
+        <form action="/action_page.php">
+            <div class="header">
+                <div class="content-header"> 
+                    <div class="color" style="background-color: rgb(3, 3, 3);"></div>
+                    <div class="color" style="background-color: rgb(231, 29, 29);"></div>
+                    <div class="color" style="background-color: rgb(251, 255, 9)"></div>
+                </div>
+                <h2 class="h"><b>แบบฟอร์มการกรอกข้อมูล</b></h1>
+            </div>
+            <fieldset>
+                <br> 
+                <label  for="prefix">คำนำหน้าชื่อ<span>*</span></label>
+                <select class="select" name="prefix" id="prefix" required style="width: 115px;">
+                        <option value="">-คำนำหน้าชื่อ-</option>
+                        <option value="นาย">นาย</option>
+                        <option value="นางสาว">นางสาว</option>
+                </select>
+                        <label for="fname">ชื่อ: <span> *</span></label>
+                        <input type="text" id="fname" name="fname" placeholder="กรุณาระบุชื่อ" required class="input" style="width: 200px;">
+                        <label for="lname">นามสกุล: <span> *</span></label>
+                        <input type="text" id="lname" name="lname" placeholder="กรุณาระบุนามสกุล" required class="input" style="width: 200px;">
+                 
+                <table style="margin-top:18px">
+                    <tr>
+                        <td><div class="q"></div></td>
+                    </tr>
+                    <tr style="margin-top: 50px;">
+                        <td><label for="dob" class="td">วันเดือนปีเกิด <span>*</span></label></td>
+                        <td><input type="date" id="dob" name="dob" required  class="input"> </td>
+                        <td><label for="fname" style="margin-left: 50px;">เพศ: <span>*</span></label></td>
+                        <td><input type="radio" id="gender1" name="gender" value="1" ><label for="html">ชาย</label> <input type="radio" id="gender2" name="gender" value="2">
+                            <label for="css">หญิง</label>   <input type="radio" id="gender3" name="gender" value="0" checked>
+                            <label for="javascript">ไม่ระบุ</label> </td>
+                    </tr>
+                    <tr>
+                        <td><div class="q"></div></td>
+                    </tr>
+                    <tr>
+                        <td><div class="q"></div></td>
+                    </tr>
+                    <tr>
+
+                        <td><label for="Emil">ที่อยู่ email @ <span>*</span></label></td>
+                        <td><input type="text" id="Emil" name="Emil" placeholder="กรุณาระระบุEmail" class="input"></td>
+                        <td><label for="Pnum">เบอร์โทรศัพท์ <span>*</span></label></td>
+                        <td><input type="text" id="Pnum" name="Pnum" placeholder="กรุณาระบุหมายเลขโทรศัพท์" class="input" style="width: 260px;"></td>
+                    </tr>
+                    <tr>
+                        <td><div class="q"></div></td>
+                    </tr>
+                </table>
+                <br>
+                <table>
+                    <tr>
+                        <td><label for="region">ภาคตามภูมิลำเนา <span>*</span></label></td>
+                        <td> <select name="region" id="region" required class="select">
+                            <option value="1">ภาคใต้</option>
+                            <option value="2">ภาคเหนือ</option>
+                            <option value="3">ภาคกลาง</option>
+                            <option value="4">อีสาน</option>
+                            <option value="0" selected>N/A</option>
+                            </select>
+                        </td>
+                        <td>
+                            <label for="address">ที่อยู่ปัจจุบัน <span>*</span></label>
+                        </td>
+                        <td> <textarea class="address" name="address" id="address" rows='1' placeholder="กรอกที่อยู่ปัจจุบัน" ></textarea></td>
+                    </tr>
+                    <tr>
+                        <td><div class="q"></div></td>
+                    </tr>
+                </table>
+                
+               
+                <table >
+                    <tr>
+                        <td><div class="space"></div></td>
+                        <td><label for="saka">สาขาที่เรียน <span>*</span></label></td>
+                        <td><input type="text" id="saka" name="saka" placeholder="กรุณาระระบุสาขาที่เรียน" required class="select" style="width: 300px;"></td>
+                        <td><div class="space"></div></td>
+                        <td><label for="grop">คณะ <span>* </span></label></td>
+                        <td><select name="grop" id="grop" class="select"style="width: 270px;">
+                            <option value="1">วทท</option>
+                            <option value="2">ศษ</option>
+                            <option value="3">วอส</option>
+                            <option value="4">ศป</option>
+                            <option value="0" selected>N/A</option>
+                        </select></td>
+                    </tr>
+                    <tr>
+                        <td><div class="q"></div></td>
+                    </tr>
+                    </table>
+                <label for="cmt">เหตุผลที่เลือกเรียนสาขานี้</label><br><br>
+                <textarea name="cmt" id="cmt" rows='4' placeholder="ระบุข้อ หากมี" class="comment"></textarea><br><br>
+
+                <label for="">ท่านรู้จักคณะนี้จากทางใดบ้าง</label><br>
+                <input type="checkbox" id="m1" name="m1" value="website">
+                <label for="m1"> website</label><br>
+                <input type="checkbox" id="m2" name="m2" value="facebook">
+                <label for="m2"> facebook</label><br>
+                <input type="checkbox" id="m3" name="m3" value="tiktok">
+                <label for="m3"> tiktok</label><br>
+                <input type="checkbox" id="m4" name="m4" value="friend">
+                <label for="m4"> friend</label><br>
+                <input class="form-check-input" type="checkbox" id="source5" name="source[]" value="แนะแนว/โรงเรียน">
+                <label class="form-check-label" for="source5">แนะแนว/โรงเรียน</label><br>
+                <input type="checkbox" id="m5" name="m5" value="other">
+                <label for="m5"> อื่นๆ</label><br><br>
+                <div class="booton">
+                <input type="submit" value="Submit" class="submit">
+                <input type="reset" value="Reset" class="submit">
+                </div><br><br>
+                
+        </form>
+    </div>
+    </fieldset>
+    <h2 style="color:rgb(14, 36, 236); background-color: rgb(255, 255, 255); width: 350px; height: 40px; padding: 5px; padding-top: 20px; border-radius: 15px;">@ 6620310155 Arisman Islam</h4>
+</body>
+
+</html>

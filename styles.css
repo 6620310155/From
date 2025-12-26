@@ -1,0 +1,108 @@
+body{
+    justify-items: center;
+    padding: 50px;
+    font-family:Arial, Helvetica, sans-serif;
+    background-image: url('PSU9.jpg');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+    
+}
+.container {
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 10px;
+    width: 850px;
+    overflow: hidden; 
+   /* เน€เธญเธเน€เธเธเธ•เนเน€เธเธฅเธญเธเธฒเธง */
+    background: rgba(255, 255, 255, 0.719); 
+    backdrop-filter: blur(10px);           /* เธ—เธณเน€เธเธฅเธญ */
+    -webkit-backdrop-filter: blur(10px);   /* เธชเธณเธซเธฃเธฑเธ Safari */
+}
+.header{
+    padding: 5px;
+    text-align: center;
+    color: rgb(5, 5, 196);
+}
+.h{
+    text-align: center;
+    border-bottom: 1px solid #aeaeae;
+    display: inline-block;
+    margin-left: 45px;
+
+}
+.color{
+    width: 15px;
+    height: 15px;
+    border-radius: 15px;
+    margin-right: 3px;
+    float: right;
+}
+.content-header{
+    margin: 5px;
+}
+
+span{
+    color: red;
+}
+label{
+    font-size: 16px;
+}
+.input{
+    width: 250px;
+    height: 30px;
+    border-radius: 5px;
+    border: 1px solid rgb(197, 183, 183);
+    padding-left: 10px;
+}
+.td {
+    margin-top: 20px;
+}
+.q {
+    height: 10px;
+}
+.comment{
+    margin-top:10px ;
+    width: 720px;
+    height: 300px;
+    padding: 10px;
+}
+.booton{
+    float: right;
+}
+.submit{
+    width: 100px;
+    height: 40px;
+}
+.select{
+    height: 30px;
+    padding-left: 10px; 
+    border: 1px solid rgba(226, 226, 226, 0.822);
+}
+.space{
+    width: 10px;
+}
+fieldset{
+    margin: 20px;
+    padding: 20px;
+    
+}
+.submit{
+    background-color: rgb(51, 48, 146);
+    width: 100px;
+    height: 40px;
+    color: aliceblue;
+    border: 1px solid black;
+}
+.submit:hover {
+    background-color: rgb(213, 219, 219);
+    transform: scale(1.02);
+    color: black;
+}
+.address{
+    width: 425px;
+    height: 30px;
+    margin-left: 5px;
+    padding: 3px;
+    border-radius: 5px;
+    border: 1px solid rgb(197, 183, 183);
+}
